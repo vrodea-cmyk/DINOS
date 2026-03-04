@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>
+dinosaurios
+</title>
+</head> 
+<h1>dinos</h1>
+<h2>dinos pros</h2>
+<h3>dinos 67</h3>
+<h4>dinoss goats</h4>
+<h5>dinos jugando roba a brainrot</h5>
+<h6>dinos con tralalero tralala y tung tunhg sahur</h6>
+<body>
+<p> la historia de los dinosaurios 
+Los dinosaurios dominaron la Tierra durante aproximadamente 165 millones de años, desde su aparición en el período Triásico hasta su extinción al final del Cretácico.</p>
+<a scr="https://redhistoria.com/dinosaurios/"<a>
+<img src="https://www.gaceta.unam.mx/wp-content/uploads/2020/06/dinsdes.jpg" alt="dibujo del equipo de
+GetCoding!" width="400px" height="236px">
+</body>
+
+h1{color:blue;}
+h2{color:red;}
+h3{color:gray;}
+h4{color:yellow;}
+h5{color:green;}
+h6{color:violet;}
